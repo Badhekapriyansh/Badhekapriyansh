@@ -196,9 +196,15 @@ My projects, skills, experience and certifications in one interactive site.
 - Performed data classification and business analysis using Excel.
 - Gained experience in data visualization and analytical decision-making.
 
-> 📅 Completed: 2026
+> 📅 Completed: June 2026
 
 ### 🤖 Oracle – Agentic AI Course
+
+- Earned an Oracle certification focused on Agentic AI.
+- Studied how AI agents plan tasks, use tools and work towards goals.
+- Building on this with further learning in Generative AI and Python
+
+> 📅 Completed: September 2026
 
 ## 🌐 Connect With Me
 
